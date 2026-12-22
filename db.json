@@ -1,0 +1,434 @@
+{
+  "topics": {
+    "ocean": {
+      "id": "ocean",
+      "name": "Môi Trường Biển",
+      "icon": "🌊",
+      "title": "Câu Hỏi Môi Trường Biển",
+      "badge": "Hiệp Sĩ Biển Xanh",
+      "questions": {
+        "easy": [
+          {
+            "q": "Vỏ chai nhựa mất bao lâu để phân hủy trong môi trường biển?",
+            "options": ["10–20 năm", "50–100 năm", "450–1.000 năm", "5–10 năm"],
+            "correct": 2,
+            "fact": "Nhựa PET tồn tại cực lâu, tích tụ thành vi nhựa nguy hiểm."
+          },
+          {
+            "q": "Mỗi năm, khoảng bao nhiêu tấn rác nhựa bị thải ra đại dương?",
+            "options": ["1 triệu tấn", "8 triệu tấn", "50 triệu tấn", "200 triệu tấn"],
+            "correct": 1,
+            "fact": "8 triệu tấn nhựa mỗi năm — tương đương đổ 1 xe tải rác xuống biển mỗi phút!"
+          },
+          {
+            "q": "Loài động vật nào thường nhầm túi nhựa với sứa để ăn?",
+            "options": ["Cá heo", "Cá mập", "Rùa biển", "Cá ngừ"],
+            "correct": 2,
+            "fact": "Rùa biển nhầm túi nhựa trong suốt với sứa — thức ăn ưa thích của chúng."
+          },
+          {
+            "q": "\"Đảo rác\" lớn nhất ở Thái Bình Dương có diện tích gần bằng?",
+            "options": ["Việt Nam", "Đảo Phú Quốc", "Gấp đôi bang Texas (~1,6 triệu km²)", "Toàn bộ châu Âu"],
+            "correct": 2,
+            "fact": "Great Pacific Garbage Patch rộng hơn 1,6 triệu km² và vẫn đang lớn dần."
+          },
+          {
+            "q": "Hành động nào KHÔNG giúp bảo vệ đại dương?",
+            "options": ["Dùng túi vải đi chợ", "Xả rác xuống cống ven biển", "Tham gia dọn rác bãi biển", "Dùng bình nước tái sử dụng"],
+            "correct": 1,
+            "fact": "Rác qua cống đổ thẳng ra sông, biển — ảnh hưởng rất lớn đến sinh vật biển."
+          },
+          {
+            "q": "Vi nhựa (microplastic) là gì?",
+            "options": ["Nhựa y tế đặc biệt", "Mảnh nhựa nhỏ hơn 5mm", "Nhựa tái chế cao cấp", "Nhựa sinh học thân thiện môi trường"],
+            "correct": 1,
+            "fact": "Vi nhựa xâm nhập vào chuỗi thức ăn — từ cá nhỏ đến bàn ăn của chúng ta."
+          },
+          {
+            "q": "San hô bị tẩy trắng hàng loạt chủ yếu do nguyên nhân gì?",
+            "options": ["Thiếu ánh sáng mặt trời", "Biến đổi khí hậu làm nhiệt độ nước biển tăng", "Cá ăn quá nhiều tảo", "Thiếu muối khoáng"],
+            "correct": 1,
+            "fact": "Khi nước ấm hơn 1–2°C, san hô xua đuổi tảo cộng sinh và chết dần."
+          },
+          {
+            "q": "Dầu tràn ra biển gây tác hại chính nào cho chim biển?",
+            "options": ["Làm chim bơi nhanh hơn", "Phủ lên lông, phá hủy khả năng cách nhiệt và bay, gây chết", "Cung cấp thêm dưỡng chất", "Không ảnh hưởng nếu lượng nhỏ"],
+            "correct": 1,
+            "fact": "Chỉ vài ml dầu bám lông cũng đủ khiến chim biển bị chết rét hoặc chìm xuống nước."
+          },
+          {
+            "q": "Rác thải nào chiếm nhiều nhất tại các bãi biển trên toàn thế giới?",
+            "options": ["Đầu lọc thuốc lá", "Vỏ chai nhựa và nắp chai", "Bao bì giấy", "Thủy tinh vỡ"],
+            "correct": 1,
+            "fact": "Vỏ chai nhựa và nắp chai là loại rác phổ biến nhất tại bãi biển toàn cầu."
+          },
+          {
+            "q": "Để bảo vệ biển khi đi tắm biển, bạn nên làm gì?",
+            "options": ["Đốt lửa trại ngay bãi biển", "Mang rác về bờ bỏ đúng nơi quy định", "Bẻ san hô làm kỷ niệm", "Cho cá ăn bánh mì và thức ăn người"],
+            "correct": 1,
+            "fact": "Mỗi hành động nhỏ — nhặt một mảnh rác — có thể cứu hàng nghìn sinh vật biển."
+          }
+        ],
+        "normal": [
+          {
+            "q": "Rừng ngập mặn ven biển có vai trò quan trọng nào với đại dương?",
+            "options": ["Cản trở tàu thuyền di chuyển", "Là nơi ươm giống cá, bảo vệ bờ biển và hấp thụ carbon", "Gây ô nhiễm nguồn nước", "Không có vai trò sinh thái đáng kể"],
+            "correct": 1,
+            "fact": "Rừng ngập mặn hấp thụ carbon gấp 4 lần rừng nhiệt đới thông thường."
+          },
+          {
+            "q": "\"Vùng chết\" (dead zone) trong đại dương hình thành do nguyên nhân nào?",
+            "options": ["Nước quá lạnh khiến cá di cư hết", "Phú dưỡng do phân bón/nước thải làm cạn kiệt oxy", "Hoạt động núi lửa dưới đáy biển", "Ánh sáng mặt trời chiếu quá mạnh"],
+            "correct": 1,
+            "fact": "Toàn cầu hiện có hơn 400 vùng chết, nhiều vùng rộng hàng nghìn km²."
+          },
+          {
+            "q": "Cá mập đóng vai trò gì trong hệ sinh thái đại dương?",
+            "options": ["Không có vai trò quan trọng", "Là kẻ săn mồi đầu chuỗi, giúp cân bằng quần thể cá", "Chỉ ăn rác hữu cơ dưới đáy biển", "Phá hủy rạn san hô"],
+            "correct": 1,
+            "fact": "Thiếu cá mập, quần thể cá trung gian bùng phát, phá hủy hệ sinh thái san hô."
+          },
+          {
+            "q": "Biến đổi khí hậu khiến đại dương bị axit hóa vì lý do gì?",
+            "options": ["Muối trong nước biển tăng lên", "Đại dương hấp thụ CO₂ dư thừa tạo thành axit carbonic", "Nhiệt độ giảm làm nước co lại", "Tảo biển thải ra quá nhiều chất thải"],
+            "correct": 1,
+            "fact": "Độ pH đại dương đã giảm 0,1 đơn vị — gây khó khăn cho sinh vật có vỏ canxi."
+          },
+          {
+            "q": "Thực vật phù du (phytoplankton) sản xuất khoảng bao nhiêu % lượng oxy trên Trái Đất?",
+            "options": ["10%", "30%", "50%", "70%"],
+            "correct": 2,
+            "fact": "Một nửa lượng oxy bạn hít thở đến từ đại dương, không phải rừng cây!"
+          },
+          {
+            "q": "Nước thải sinh hoạt chưa qua xử lý thải ra biển gây hậu quả gì nghiêm trọng nhất?",
+            "options": ["Làm nước biển ấm hơn đôi chút", "Gây phú dưỡng, tảo nở hoa độc hại, sinh vật chết ngạt", "Cung cấp thêm dinh dưỡng cho cá", "Làm nước trong và sạch hơn"],
+            "correct": 1,
+            "fact": "Tảo nở hoa (algal bloom) có thể giết chết toàn bộ sinh vật trong một vùng rộng lớn."
+          },
+          {
+            "q": "Ống hút nhựa một lần mất bao lâu để phân hủy hoàn toàn?",
+            "options": ["2–5 năm", "20–50 năm", "150–200 năm", "500–1.000 năm"],
+            "correct": 2,
+            "fact": "Mỗi ngày người Mỹ dùng và bỏ 500 triệu ống hút nhựa!"
+          },
+          {
+            "q": "Khu bảo tồn biển (Marine Protected Area) mang lại lợi ích gì?",
+            "options": ["Tăng sản lượng đánh bắt cá trong khu vực đó", "Cho phép sinh vật biển phục hồi, tăng đa dạng sinh học", "Không có tác dụng thực tế", "Chỉ bảo vệ loài cá hiếm, không ảnh hưởng chuỗi thức ăn"],
+            "correct": 1,
+            "fact": "Khu bảo tồn biển có thể tăng mật độ cá lên gấp 3 lần trong vòng 10 năm."
+          },
+          {
+            "q": "Ô nhiễm ánh sáng ven biển ảnh hưởng đến loài sinh vật nào nhiều nhất?",
+            "options": ["San hô sâu dưới biển", "Rùa biển con tìm đường ra biển theo ánh sáng tự nhiên", "Cá mập trắng lớn", "Cá heo vùng nhiệt đới"],
+            "correct": 1,
+            "fact": "Rùa con bị ánh đèn đô thị dẫn lên bờ thay vì ra biển, chết khô hàng loạt."
+          },
+          {
+            "q": "Rùa biển trưởng thành sống được bao lâu?",
+            "options": ["5–10 năm", "20–30 năm", "80–100 năm hoặc hơn", "200 năm"],
+            "correct": 2,
+            "fact": "Rùa biển có thể sống đến 100 năm nhưng 1/1.000 trứng mới sống sót đến trưởng thành."
+          }
+        ],
+        "hard": [
+          {
+            "q": "Hiệp ước quốc tế nào cấm đánh bắt cá voi thương mại (trừ một số ngoại lệ)?",
+            "options": ["Nghị định thư Kyoto", "Công ước CITES", "Lệnh cấm của IWC năm 1986", "Hiệp định Paris về khí hậu"],
+            "correct": 2,
+            "fact": "Ủy ban Săn bắt Cá voi Quốc tế (IWC) ban lệnh cấm từ 1986, nhưng vẫn còn tranh cãi."
+          },
+          {
+            "q": "Mực nước biển dâng chủ yếu do nguyên nhân nào?",
+            "options": ["Lượng mưa tăng đổ vào biển", "Băng ở Bắc Cực và Nam Cực tan chảy + nước giãn nở do nóng lên", "Núi lửa dưới đáy biển phun trào", "Trồng thêm rừng ngập mặn"],
+            "correct": 1,
+            "fact": "Nước biển đã dâng trung bình 20cm trong 100 năm qua, tốc độ ngày càng nhanh hơn."
+          },
+          {
+            "q": "Loài san hô bị đe dọa nào KHÔNG thuộc nguyên nhân con người?",
+            "options": ["Đánh bắt cá bằng thuốc nổ", "Ô nhiễm phân bón nông nghiệp", "Sóng thần tự nhiên", "Lặn biển thương mại không kiểm soát"],
+            "correct": 2,
+            "fact": "Hầu hết mối đe dọa với san hô hiện nay đều đến từ hoạt động của con người."
+          },
+          {
+            "q": "\"Đường đời\" của một chiếc túi nilon sử dụng 1 lần là bao lâu so với thời gian tồn tại của nó?",
+            "options": ["Dùng 1 giờ, tồn tại 10 năm", "Dùng 15 phút, tồn tại 500–1.000 năm", "Dùng 1 ngày, tồn tại 10 năm", "Dùng 1 tuần, tồn tại 50 năm"],
+            "correct": 1,
+            "fact": "15 phút sử dụng, 500 năm gây hại — lý do chính để từ bỏ túi nilon."
+          },
+          {
+            "q": "Tại sao cá voi chết thường có hàng trăm kg nhựa trong dạ dày?",
+            "options": ["Cá voi thích ăn nhựa vì có mùi tanh", "Nhựa lơ lửng trong nước trông giống mực và cá nhỏ — thức ăn của cá voi", "Nhựa cung cấp dinh dưỡng cho cá voi", "Cá voi lọc nước biển nên hút vào nhựa"],
+            "correct": 1,
+            "fact": "Năm 2019, một cá voi chết ở Philippines có tới 40 kg túi nhựa trong bụng."
+          },
+          {
+            "q": "Đánh bắt cá bằng lưới đáy (bottom trawling) gây hại gì cho đại dương?",
+            "options": ["Không ảnh hưởng đến san hô", "Phá hủy toàn bộ sinh vật đáy biển, san hô, và môi trường sống", "Giúp làm sạch đáy biển", "Chỉ bắt cá lớn, không ảnh hưởng cá nhỏ"],
+            "correct": 1,
+            "fact": "Lưới đáy phá hủy 70% san hô nước lạnh mà nó quét qua — tồn tại hàng trăm năm."
+          },
+          {
+            "q": "Vì sao tiếng ồn từ tàu thuyền và sonar quân sự gây hại cho cá voi?",
+            "options": ["Làm cá voi bị điếc hoàn toàn ngay lập tức", "Gây mất phương hướng, cá voi không thể giao tiếp và săn mồi bằng siêu âm", "Kích thích cá voi sinh sản nhiều hơn", "Tiếng ồn đẩy cá voi ra xa khu đánh bắt — có lợi"],
+            "correct": 1,
+            "fact": "Cá voi lưng gù đang thay đổi bài hát của chúng do tiếng ồn đại dương ngày càng tăng."
+          },
+          {
+            "q": "Khái niệm \"Kinh tế tuần hoàn\" (Circular Economy) áp dụng vào nhựa có nghĩa là gì?",
+            "options": ["Sản xuất nhựa theo vòng tròn liên tục không cần tái chế", "Thiết kế sản phẩm nhựa để tái dùng, tái chế, không thành rác thải", "Xuất khẩu rác nhựa sang nước khác để xử lý", "Đốt nhựa để lấy năng lượng"],
+            "correct": 1,
+            "fact": "Hiện chỉ 9% nhựa từng sản xuất được tái chế — 91% thành rác thải hoặc đốt."
+          },
+          {
+            "q": "Loài sinh vật nào được gọi là \"kỹ sư của đại dương\" vì khả năng tạo môi trường sống cho hàng ngàn loài khác?",
+            "options": ["Cá heo", "San hô", "Cá mập trắng lớn", "Bạch tuộc khổng lồ"],
+            "correct": 1,
+            "fact": "Rạn san hô che phủ <1% đại dương nhưng hỗ trợ 25% tất cả sinh vật biển."
+          },
+          {
+            "q": "Bạn có thể làm gì MỖI NGÀY để giúp bảo vệ đại dương?",
+            "options": ["Không cần làm gì — cá nhân không có tác động lớn", "Tiết kiệm nước, từ chối đồ nhựa 1 lần, chọn hải sản bền vững, lan toả ý thức", "Chỉ cần chia sẻ bài đăng môi trường trên mạng xã hội", "Chỉ cần không đi biển để không làm ô nhiễm"],
+            "correct": 1,
+            "fact": "7,9 tỷ người mỗi người thay đổi một thói quen nhỏ = tác động khổng lồ cho đại dương!"
+          }
+        ]
+      }
+    },
+    "html_css": {
+      "id": "html_css",
+      "name": "Lập Trình HTML & CSS",
+      "icon": "💻",
+      "title": "Câu Hỏi HTML & CSS",
+      "badge": "Chuyên Gia Web Dev",
+      "questions": {
+        "easy": [
+          {
+            "q": "Thẻ HTML nào được dùng để tạo một đường dẫn liên kết (hyperlink)?",
+            "options": ["<link>", "<a>", "<href>", "<url>"],
+            "correct": 1,
+            "fact": "Thẻ <a> đại diện cho Anchor element, dùng thuộc tính href để chỉ định URL."
+          },
+          {
+            "q": "Trong HTML, thẻ nào dùng để tạo tiêu đề có kích thước lớn nhất?",
+            "options": ["<h6>", "<head>", "<h1>", "<header>"],
+            "correct": 2,
+            "fact": "Thẻ <h1> biểu thị tiêu đề cấp 1 (mức cao nhất) trong sơ đồ tài liệu HTML."
+          },
+          {
+            "q": "Thuộc tính CSS nào được sử dụng để thay đổi màu nền của một phần tử?",
+            "options": ["color", "background-color", "bgcolor", "canvas-color"],
+            "correct": 1,
+            "fact": "background-color thiết lập màu nền, trong khi color dùng cho màu chữ."
+          },
+          {
+            "q": "Thẻ HTML nào dùng để chèn hình ảnh vào trang web?",
+            "options": ["<image>", "<img>", "<pic>", "<src>"],
+            "correct": 1,
+            "fact": "Thẻ <img> là thẻ tự đóng (void element), cần thuộc tính src và alt."
+          },
+          {
+            "q": "Đoạn mã CSS nào chọn tất cả các thẻ <p> có lớp (class) là \"highlight\"?",
+            "options": ["p #highlight", "p.highlight", "p->highlight", "p:highlight"],
+            "correct": 1,
+            "fact": "Dấu chấm . dùng cho class selector, kết hợp p.highlight chọn các thẻ <p> chứa class highlight."
+          },
+          {
+            "q": "Thuộc tính nào trong thẻ <img> bắt buộc phải có để hỗ trợ khả năng truy cập (accessibility)?",
+            "options": ["title", "alt", "href", "name"],
+            "correct": 1,
+            "fact": "Thuộc tính alt cung cấp văn bản thay thế khi ảnh không tải được hoặc cho trình đọc màn hình."
+          },
+          {
+            "q": "Để căn giữa văn bản theo chiều ngang trong CSS, ta dùng thuộc tính nào?",
+            "options": ["text-align: center;", "vertical-align: center;", "align-content: center;", "margin: center;"],
+            "correct": 0,
+            "fact": "text-align: center căn giữa các phần tử nội dòng (inline) hoặc văn bản bên trong một khối."
+          },
+          {
+            "q": "Thẻ nào trong HTML5 dùng để định nghĩa danh sách có thứ tự (được đánh số)?",
+            "options": ["<ul>", "<ol>", "<li>", "<list>"],
+            "correct": 1,
+            "fact": "<ol> viết tắt của Ordered List, các mục bên trong dùng thẻ <li>."
+          },
+          {
+            "q": "Trong CSS Box Model, thành phần nằm giữa Content và Border là gì?",
+            "options": ["Margin", "Padding", "Outline", "Gap"],
+            "correct": 1,
+            "fact": "Thứ tự từ trong ra ngoài: Content -> Padding -> Border -> Margin."
+          },
+          {
+            "q": "Ký tự nào được sử dụng để đại diện cho ID selector trong CSS?",
+            "options": [". (dấu chấm)", "# (thẻ thăng)", "* (dấu sao)", "@ (ký tự a)"],
+            "correct": 1,
+            "fact": "Ký tự # chọn phần tử theo id duy nhất (ví dụ: #header)."
+          }
+        ],
+        "normal": [
+          {
+            "q": "Giá trị display nào biến phần tử thành một flex container?",
+            "options": ["display: block;", "display: inline;", "display: flex;", "display: grid-flex;"],
+            "correct": 2,
+            "fact": "display: flex bật mô hình Flexbox cho phần tử và các con trực tiếp của nó."
+          },
+          {
+            "q": "Trong CSS Flexbox, thuộc tính nào dùng để căn chỉnh các item theo trục chính (main axis)?",
+            "options": ["align-items", "justify-content", "align-content", "flex-direction"],
+            "correct": 1,
+            "fact": "justify-content điều chỉnh các phần tử theo trục chính, mặc định là trục ngang (row)."
+          },
+          {
+            "q": "Giá trị position nào trong CSS làm cho phần tử cố định so với cửa sổ trình duyệt (viewport)?",
+            "options": ["position: absolute;", "position: relative;", "position: fixed;", "position: sticky;"],
+            "correct": 2,
+            "fact": "position: fixed giữ phần tử ở nguyên vị trí màn hình ngay cả khi cuộn trang."
+          },
+          {
+            "q": "Sự khác biệt chính giữa display: none và visibility: hidden là gì?",
+            "options": [
+              "display: none ẩn nhưng vẫn giữ chỗ; visibility: hidden xóa hẳn vị trí khỏi layout",
+              "display: none xóa hẳn khỏi layout; visibility: hidden ẩn nhưng vẫn chiếm không gian",
+              "Cả hai hoàn toàn giống nhau",
+              "visibility: hidden chỉ dùng cho hình ảnh"
+            ],
+            "correct": 1,
+            "fact": "display: none loại bỏ phần tử khỏi dòng chảy trang web; visibility: hidden giữ nguyên kích thước không gian."
+          },
+          {
+            "q": "Trong CSS Grid, thuộc tính nào định nghĩa số lượng và kích thước các cột?",
+            "options": ["grid-template-columns", "grid-column-gap", "grid-auto-flow", "flex-columns"],
+            "correct": 0,
+            "fact": "grid-template-columns xác định danh sách các cột trong grid container (ví dụ: repeat(3, 1fr))."
+          },
+          {
+            "q": "Thẻ HTML5 semantic nào phù hợp nhất để chứa bài viết độc lập (blog post, news article)?",
+            "options": ["<div>", "<section>", "<article>", "<aside>"],
+            "correct": 2,
+            "fact": "<article> dùng cho nội dung tự chứa đựng, có thể phân phối hoặc tái sử dụng độc lập."
+          },
+          {
+            "q": "Trong Selector Specificity của CSS, độ ưu tiên nào cao hơn?",
+            "options": ["Class Selector (.btn)", "ID Selector (#btn)", "Element Selector (button)", "Universal Selector (*)"],
+            "correct": 1,
+            "fact": "Độ ưu tiên (Specificity): Inline style > ID > Class/Attribute/Pseudo-class > Element."
+          },
+          {
+            "q": "Đoạn mã CSS box-sizing: border-box; có tác dụng gì?",
+            "options": [
+              "Tự động thêm đường viền đỏ quanh phần tử",
+              "Tính padding và border vào tổng width và height của phần tử",
+              "Loại bỏ hoàn toàn margin",
+              "Biến phần tử thành hình tròn"
+            ],
+            "correct": 1,
+            "fact": "border-box giúp kích thước thật của khung bằng chính giá trị width/height đã đặt."
+          },
+          {
+            "q": "Pseudo-class nào trong CSS áp dụng khi người chơi rê chuột qua một phần tử?",
+            "options": [":active", ":focus", ":hover", ":visited"],
+            "correct": 2,
+            "fact": ":hover áp dụng style khi con trỏ chuột nằm trên phần tử."
+          },
+          {
+            "q": "Cú pháp Media Query nào dùng để áp dụng style cho màn hình có độ rộng tối đa 768px?",
+            "options": [
+              "@media (max-width: 768px)",
+              "@media (min-width: 768px)",
+              "@screen and (width <= 768)",
+              "@media screen: 768px"
+            ],
+            "correct": 0,
+            "fact": "@media (max-width: 768px) thường được áp dụng cho thiết bị di động và máy tính bảng nhỏ."
+          }
+        ],
+        "hard": [
+          {
+            "q": "Thứ tự ưu tiên Specificity đúng cho 4 selector sau: (1) #nav .item:hover, (2) .nav .item, (3) ul#nav li.item a, (4) style=\"color:red\"?",
+            "options": [
+              "(4) > (3) > (1) > (2)",
+              "(4) > (1) > (3) > (2)",
+              "(1) > (4) > (3) > (2)",
+              "(3) > (1) > (4) > (2)"
+            ],
+            "correct": 0,
+            "fact": "(4) Inline style (1,0,0,0); (3) ul#nav li.item a có 1 ID, 1 Class, 2 Elements (0,1,1,2); (1) #nav .item:hover có 1 ID, 2 Classes (0,1,2,0); (2) 2 Classes (0,0,2,0)."
+          },
+          {
+            "q": "Thuộc tính transform nào giúp tạo hiệu ứng nghiêng phần tử trên trục X?",
+            "options": ["rotateX()", "skewX()", "matrix()", "translateZ()"],
+            "correct": 1,
+            "fact": "skewX(deg) biến dạng nghiêng phần tử theo trục ngang X trong không gian 2D/3D."
+          },
+          {
+            "q": "Trong CSS Grid, đơn vị `fr` là viết tắt của từ gì?",
+            "options": ["Fractional unit (Phần tỷ lệ)", "Frame rate", "Free space", "Fixed ratio"],
+            "correct": 0,
+            "fact": "1fr đại diện cho 1 phần khoảng trống còn lại trong Grid container."
+          },
+          {
+            "q": "Điều gì xảy ra khi hai phần tử block đứng cạnh nhau theo chiều dọc có margin-bottom: 30px và margin-top: 20px?",
+            "options": [
+              "Khoảng cách giữa chúng là 50px",
+              "Khoảng cách giữa chúng là 30px (Margin Collapse)",
+              "Khoảng cách giữa chúng là 20px",
+              "Xảy ra lỗi hiển thị CSS"
+            ],
+            "correct": 1,
+            "fact": "Hiện tượng Margin Collapse: các margin dọc kề nhau sẽ gộp lại thành giá trị lớn nhất."
+          },
+          {
+            "q": "Thuộc tính CSS nào cho phép phần tử bỏ qua các sự kiện chuột (click, hover, drag)?",
+            "options": ["pointer-events: none;", "user-select: none;", "cursor: default;", "touch-action: none;"],
+            "correct": 0,
+            "fact": "pointer-events: none khiến phần tử không nhận bất kỳ sự kiện tương tác chuột/chạm nào."
+          },
+          {
+            "q": "Hàm CSS nào cho phép thực hiện phép tính kết hợp các đơn vị khác nhau (vd: calc(100% - 20px))?",
+            "options": ["compute()", "calc()", "math()", "eval()"],
+            "correct": 1,
+            "fact": "calc() cho phép thực hiện các phép tính + - * / ngay trong thuộc tính CSS."
+          },
+          {
+            "q": "Pseudo-element nào trong CSS tạo ra một phần tử ảo ngay trước nội dung của phần tử được chọn?",
+            "options": [":before", "::before", "::first-child", "::prepend"],
+            "correct": 1,
+            "fact": "::before (chuẩn CSS3 dùng 2 dấu hai chấm) tạo một pseudo-element đòi hỏi thuộc tính content."
+          },
+          {
+            "q": "Trong HTML, aria-label được dùng để làm gì?",
+            "options": [
+              "Đổi font chữ cho thẻ",
+              "Cung cấp chuỗi nhãn mô tả cho thiết bị hỗ trợ (screen reader)",
+              "Tạo hiệu ứng tooltip khi hover",
+              "Tự động dịch ngôn ngữ"
+            ],
+            "correct": 1,
+            "fact": "aria-label thuộc chuẩn WAI-ARIA giúp tiếp cận web tốt hơn cho người khuyết thị."
+          },
+          {
+            "q": "Giá trị flex shorthand: `flex: 1 0 auto;` đại diện cho 3 thuộc tính nào theo thứ tự?",
+            "options": [
+              "flex-grow, flex-shrink, flex-basis",
+              "flex-shrink, flex-grow, flex-basis",
+              "flex-basis, flex-grow, flex-shrink",
+              "flex-order, flex-grow, flex-shrink"
+            ],
+            "correct": 0,
+            "fact": "Shorthand `flex` có thứ tự là flex-grow, flex-shrink, flex-basis."
+          },
+          {
+            "q": "Cơ chế Z-Index trong CSS chỉ hoạt động trên các phần tử đáp ứng điều kiện nào?",
+            "options": [
+              "Có thuộc tính display: flex;",
+              "Có thuộc tính position khác static (relative, absolute, fixed, sticky) hoặc là flex/grid item",
+              "Có thuộc tính background-color",
+              "Có thuộc tính width và height cố định"
+            ],
+            "correct": 1,
+            "fact": "z-index tạo Stacking Context khi phần tử được định vị (positioned) hoặc thuộc Flex/Grid Container."
+          }
+        ]
+      }
+    }
+  }
+}

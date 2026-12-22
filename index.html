@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surf! – Edge Game</title>
+  <meta name="description" content="Game lướt sóng giống Microsoft Edge Surf" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════ START SCREEN ══════════ -->
+  <div id="start-screen" class="overlay active">
+    <div class="sky-layer">
+      <div class="bubble bubble-1"></div>
+      <div class="bubble bubble-2"></div>
+      <div class="bubble bubble-3"></div>
+      <div class="bubble bubble-4"></div>
+      <div class="bubble bubble-5"></div>
+      <div class="bubble bubble-6"></div>
+      <div class="sun-glare"></div>
+    </div>
+    <div class="wave-layer"></div>
+
+    <div class="start-layout">
+      <!-- Card chính -->
+      <div class="start-card">
+        <div class="logo-area">
+          <div class="logo-icon">🏄</div>
+          <h1 class="logo-title">SURF!</h1>
+          <p class="logo-sub">Chuột hoặc A/D di chuyển · ⚡ <strong>Giữ Chuột Trái hoặc phím Shift để TĂNG TỐC!</strong></p>
+        </div>
+
+        <!-- Nhập tên -->
+        <div class="name-row">
+          <label class="name-label" for="player-name-input">👤 Tên của bạn</label>
+          <input
+            type="text"
+            id="player-name-input"
+            class="name-input"
+            placeholder="Nhập tên người chơi..."
+            maxlength="20"
+            autocomplete="off"
+          />
+        </div>
+
+        <!-- Mode -->
+        <div class="mode-row">
+          <button class="mode-btn active" id="mode-easy"   onclick="selectMode('easy')">
+            <span class="m-icon">🌊</span>
+            <span class="m-name">Dễ</span>
+            <span class="m-sub">3 ❤️ · 5 câu</span>
+          </button>
+          <button class="mode-btn" id="mode-normal" onclick="selectMode('normal')">
+            <span class="m-icon">🏄</span>
+            <span class="m-name">Trung Bình</span>
+            <span class="m-sub">2 ❤️ · 8 câu</span>
+          </button>
+          <button class="mode-btn" id="mode-hard"   onclick="selectMode('hard')">
+            <span class="m-icon">⚡</span>
+            <span class="m-name">Khó</span>
+            <span class="m-sub">1 ❤️ · 10 câu</span>
+          </button>
+        </div>
+
+        <!-- Controls -->
+        <div class="ctrl-hint">
+          <span class="ctrl-item">🖱️ Di chuột</span>
+          <span class="ctrl-sep">·</span>
+          <span class="ctrl-item">⌨️ ← →</span>
+          <span class="ctrl-sep">·</span>
+          <span class="ctrl-item">⌨️ Space: Đổi NV</span>
+          <span class="ctrl-sep">·</span>
+          <span class="ctrl-item">P Tạm dừng</span>
+        </div>
+
+        <button class="btn-play" onclick="startGame()">▶ BẮT ĐẦU</button>
+      </div>
+
+      <!-- Bảng xếp hạng -->
+      <div class="leaderboard-card">
+        <div class="lb-header">
+          <span class="lb-trophy">🏆</span>
+          <h2 class="lb-title">Bảng Xếp Hạng</h2>
+        </div>
+        <div id="leaderboard-list" class="lb-list">
+          <!-- Filled by JS -->
+          <div class="lb-empty">Chưa có kỷ lục nào.<br/>Hãy là người đầu tiên! 🌊</div>
+        </div>
+        <button class="lb-clear-btn" onclick="clearLeaderboard()">🗑 Xóa tất cả</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════ GAME ══════════ -->
+  <div id="game-container">
+    <div id="hud">
+      <div id="hud-lives" class="hud-block">
+        <div id="lives-container"></div>
+        <button id="hud-char-btn" class="hud-char-badge" title="Đổi nhân vật (phím Space)" onclick="quickSwitchCharacter()">🏄</button>
+      </div>
+      <div id="hud-mid" class="hud-block">
+        <div id="score-box">
+          <span id="score-label">ĐIỂM</span>
+          <span id="score-val">0</span>
+        </div>
+        <div class="hud-mid-pills">
+          <div id="hud-quiz-pill" class="hud-quiz-pill">
+            <span class="hud-quiz-icon">🌊</span>
+            <span id="hud-quiz-text">Câu: 0/5</span>
+          </div>
+          <div id="hud-dist-pill" class="hud-dist-pill">
+            <span class="hud-dist-icon">📏</span>
+            <span id="hud-dist-val">0m</span>
+          </div>
+        </div>
+        <div id="combo-display" class="hidden">
+          <span id="combo-val">×2</span> COMBO!
+        </div>
+      </div>
+      <div id="hud-right" class="hud-block">
+        <div id="player-name-hud"></div>
+        <span id="hud-badge" class="hud-badge-tag hidden">🏅 Hiệp Sĩ Biển</span>
+        <div id="speed-box">
+          <span id="speed-label">TỐC ĐỘ</span>
+          <span id="speed-val">1.0×</span>
+        </div>
+        <button id="pause-btn" onclick="togglePause()">⏸</button>
+      </div>
+      <!-- Thanh năng lượng Tăng Tốc Nitro -->
+      <div id="hud-nitro-track" class="hud-nitro-track">
+        <div id="hud-nitro-bar" class="hud-nitro-bar"></div>
+      </div>
+    </div>
+
+    <div id="powerup-bar"></div>
+    <canvas id="game-canvas"></canvas>
+  </div>
+
+  <!-- ══════════ PAUSE ══════════ -->
+  <div id="pause-screen" class="overlay">
+    <div class="dialog-card">
+      <div class="dialog-icon">⏸</div>
+      <h2>Tạm Dừng</h2>
+      <p id="pause-score-text">Điểm: <strong>0</strong></p>
+      <div class="dialog-btns">
+        <button class="btn-resume" onclick="togglePause()">▶ Tiếp tục</button>
+        <button class="btn-secondary" onclick="goToMenu()">🏠 Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════ GAME OVER ══════════ -->
+  <div id="gameover-screen" class="overlay">
+    <div class="sky-layer">
+      <div class="bubble bubble-1"></div>
+      <div class="bubble bubble-2"></div>
+      <div class="bubble bubble-3"></div>
+      <div class="bubble bubble-4"></div>
+      <div class="bubble bubble-5"></div>
+      <div class="bubble bubble-6"></div>
+      <div class="sun-glare"></div>
+    </div>
+    <div class="wave-layer"></div>
+
+    <div class="go-layout">
+      <!-- Kết quả -->
+      <div class="start-card go-result-card">
+        <div class="go-header">
+          <span id="go-icon" class="go-icon">💥</span>
+          <h2 id="go-title" class="go-title">WIPEOUT!</h2>
+          <p id="go-player-name" class="go-playername"></p>
+          <p id="go-subtitle" class="go-subtitle"></p>
+        </div>
+
+        <!-- Hộp báo cáo Quiz -->
+        <div id="go-quiz-report" class="go-quiz-box">
+          <div class="quiz-report-header">
+            <span id="quiz-report-icon" class="quiz-report-icon">🏆</span>
+            <div class="quiz-report-title-group">
+              <div id="quiz-report-tag" class="quiz-report-tag">KẾT QUẢ CÂU HỎI</div>
+              <div id="quiz-report-title" class="quiz-report-title">Tuyệt đối 100%!</div>
+            </div>
+          </div>
+          <div class="quiz-report-stats">
+            <div class="qstat-item correct">
+              <span class="qstat-icon">✅</span>
+              <span class="qstat-label">Đúng:</span>
+              <strong id="quiz-stat-correct">0</strong>
+            </div>
+            <div class="qstat-item wrong">
+              <span class="qstat-icon">❌</span>
+              <span class="qstat-label">Sai:</span>
+              <strong id="quiz-stat-wrong">0</strong>
+            </div>
+            <div class="qstat-item total">
+              <span class="qstat-icon">📊</span>
+              <span class="qstat-label">Tỉ lệ:</span>
+              <strong id="quiz-stat-percent">0%</strong>
+            </div>
+          </div>
+          <div id="quiz-report-message" class="quiz-report-message"></div>
+        </div>
+
+        <div class="score-table">
+          <div class="st-row highlight">
+            <span>Điểm của bạn</span>
+            <strong id="final-score">0</strong>
+          </div>
+          <div class="st-row">
+            <span>🏆 Kỷ lục của bạn</span>
+            <span id="final-best">0</span>
+          </div>
+          <div class="st-row">
+            <span>📏 Quãng đường</span>
+            <span id="final-dist">0 m</span>
+          </div>
+          <div class="st-row">
+            <span>⭐ Vật phẩm</span>
+            <span id="final-items">0</span>
+          </div>
+          <div class="st-row" id="go-rank-row">
+            <span>🥇 Hạng</span>
+            <span id="final-rank">#–</span>
+          </div>
+          <div class="st-row hidden" id="go-badge-row">
+            <span>🏅 Danh Hiệu</span>
+            <span id="go-badge-val" style="color:#ffd54f;font-weight:bold;">Hiệp Sĩ Biển Xanh</span>
+          </div>
+        </div>
+
+        <div id="new-record-badge" class="hidden">🎉 KỶ LỤC MỚI!</div>
+
+        <button class="btn-play" onclick="startGame()">▶ CHƠI LẠI</button>
+        <button class="btn-secondary-full" onclick="goToMenu()">🏠 Quay Về Trang Chủ</button>
+      </div>
+
+      <!-- Mini leaderboard -->
+      <div class="leaderboard-card go-lb-card">
+        <div class="lb-header">
+          <span class="lb-trophy">🏆</span>
+          <h2 class="lb-title">Top 10</h2>
+        </div>
+        <div id="go-leaderboard-list" class="lb-list">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════ QUIZ MODAL ══════════ -->
+  <div id="quiz-modal" class="quiz-overlay">
+    <div class="quiz-card">
+
+      <!-- Header -->
+      <div class="quiz-header">
+        <div class="quiz-icon">🌊</div>
+        <div class="quiz-header-text">
+          <div class="quiz-title">Câu Hỏi Môi Trường Biển</div>
+          <div id="quiz-counter" class="quiz-counter">Câu 1 / 10</div>
+        </div>
+        <!-- Timer -->
+        <div id="quiz-timer-box" class="quiz-timer-box">
+          <div class="quiz-timer-ring">
+            <span id="quiz-timer-val">15</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timer bar -->
+      <div class="quiz-timer-track">
+        <div id="quiz-timer-bar" class="quiz-timer-bar"></div>
+      </div>
+
+      <!-- Question -->
+      <p id="quiz-question" class="quiz-question">Câu hỏi...</p>
+
+      <!-- Options -->
+      <div class="quiz-options">
+        <button class="quiz-option" id="quiz-opt-0"></button>
+        <button class="quiz-option" id="quiz-opt-1"></button>
+        <button class="quiz-option" id="quiz-opt-2"></button>
+        <button class="quiz-option" id="quiz-opt-3"></button>
+      </div>
+
+      <!-- Feedback -->
+      <div id="quiz-feedback" class="quiz-feedback hidden"></div>
+
+      <!-- Fact -->
+      <div id="quiz-fact" class="quiz-fact hidden"></div>
+
+      <!-- Continue button -->
+      <button id="quiz-continue-btn" class="quiz-continue-btn hidden">Tiếp tục lướt sóng ▶</button>
+    </div>
+  </div>
+
+  <!-- ══════════ CONGRATS BADGE MODAL ══════════ -->
+  <div id="badge-modal" class="overlay">
+    <div class="badge-card">
+      <div class="badge-icon-wrapper">
+        <div class="badge-icon-glow"></div>
+        <div class="badge-icon">🏅</div>
+      </div>
+      <h2 class="badge-title">HUY HIỆU BẢO VỆ ĐẠI DƯƠNG</h2>
+      <p id="badge-modal-sub" class="badge-sub">Bạn đã trả lời xuất sắc tất cả câu hỏi bảo vệ môi trường biển! 🌊</p>
+      
+      <div class="badge-bonus-box">
+        <span class="badge-bonus-label">DANH DỰ ĐẠI DƯƠNG</span>
+        <strong id="badge-modal-bonus" class="badge-bonus-val">+5,000 điểm</strong>
+      </div>
+
+      <button id="badge-close-btn" class="btn-play btn-badge">🏄 NHẬN HUY HIỆU & TIẾP TỤC</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
