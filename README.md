@@ -2,6 +2,8 @@
 
 Game lướt sóng phong cách **Microsoft Edge Surf** kết hợp hệ thống **Quiz giáo dục bảo vệ môi trường biển**, được xây dựng hoàn toàn bằng **HTML5 Canvas, CSS3 và Vanilla JavaScript (ES6+)** — không cần framework hay bước build, mở là chơi được ngay.
 
+🌐 **Live Demo:** [hikarot.github.io/game-surf](https://hikarot.github.io/game-surf/)
+
 ---
 
 ## ✨ Tính năng nổi bật
